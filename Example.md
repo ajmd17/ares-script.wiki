@@ -1,5 +1,6 @@
-In Ares, objects are dynamically typed. Functions and values are interchangeable.
+# In Ares, objects are dynamically typed. Functions and values are interchangeable.
 
+Example:
     module example1;
 
     func some_function() {
