@@ -2,7 +2,7 @@
 Functions and values are interchangeable.
 Here is an example.
 
-    module example1;
+    module DynamicTypingExample;
 
     func SomeFunction {
       return "a string";
