@@ -8,24 +8,24 @@ Here is an example.
       return "a string";
     }
 
-    // print result of calling SomeFunction()
-    print("SomeFunction() = ", SomeFunction(), "\n");
-    // Prints out:
-    //   SomeFunction() = a string
+Let's print result of calling SomeFunction().
 
-    // set function to value
+    print("SomeFunction() = ", SomeFunction(), "\n");
+
+It will print out:
+
+    SomeFunction() = a string
+
+
+Now, let's try setting the function to be value.
+
     SomeFunction = "Not a function!";
-    // note: we are not invoking SomeFunction with () ... we are just printing the value!
+
+Let's print it out.
+Note, we are not invoking SomeFunction with () ... we are just printing the value!
+
     print("SomeFunction = ", SomeFunction, "\n");
-    // Prints out:
-    //   SomeFunction = Not a function!
 
-    // now, let's set it back to a function!
-    SomeFunction = func { 
-      return "I'm a function again";
-    }
+This should print out:
 
-    // Let's invoke it!
-    print("SomeFunction() = ", SomeFunction(), "\n");
-    // Prints out:
-    //   SomeFunction() = I'm a function again
+    SomeFunction = Not a function!
