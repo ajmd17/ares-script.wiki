@@ -4,22 +4,28 @@ Here is an example.
 
     module example1;
 
-    func some_function() {
-      return 'a string';
+    func SomeFunction {
+      return "a string";
     }
 
-    // print result of calling some_function()
-    print('some_function() = ', some_function(), '\n');
+    // print result of calling SomeFunction()
+    print("SomeFunction() = ", SomeFunction(), "\n");
+    // Prints out:
+    //   SomeFunction() = a string
 
     // set function to value
-    some_function = 'hello world';
-    // note: calling the value like a function now with () will throw an error
-    print('some_function = ', some_function, '\n');
+    SomeFunction = "Not a function!";
+    // note: we are not invoking SomeFunction with () ... we are just printing the value!
+    print("SomeFunction = ", SomeFunction, "\n");
+    // Prints out:
+    //   SomeFunction = Not a function!
 
-    // set it back to a function
-    some_function = func() { 
-      return 'i\'m a function again';
+    // now, let's set it back to a function!
+    SomeFunction = func { 
+      return "I'm a function again";
     }
 
-    // print result again
-    print('some_function() = ', some_function(), '\n');
+    // Let's invoke it!
+    print("SomeFunction() = ", SomeFunction(), "\n");
+    // Prints out:
+    //   SomeFunction() = I'm a function again
